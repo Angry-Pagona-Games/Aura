@@ -1,0 +1,29 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0,0",
+	"FriendlyName": "Asset Zoo Maker",
+	"Description": "Automatically lays out all Static & Skeletal Meshes into an Asset Zoo level with grouping, labels, camera rail, and packing.",
+	"Category": "Editor",
+	"CreatedBy": "Vherb Media LLC",
+	"CreatedByURL": "",
+	"DocsURL": "https://docs.google.com/document/d/1DduvjNZRLv2Zo64jVrQIw2y4LYlDf-Ah41mY6MHFQ6k/edit?usp=sharing",
+	"MarketplaceURL": "",
+	"SupportURL": "vherbmedia@gmail.com",
+	"EngineVersion": "5.7.0",
+	"CanContainContent": true,
+	"Installed": true,
+	"SupportedTargetPlatforms": [
+		"Win64"
+	],
+	"Modules": [
+		{
+			"Name": "AssetZooMaker",
+			"Type": "Editor",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [
+				"Win64"
+			]
+		}
+	]
+}
